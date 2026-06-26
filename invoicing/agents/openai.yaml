@@ -1,0 +1,4 @@
+interface:
+  display_name: "Invoicing"
+  short_description: "Generate consulting invoices from activity data"
+  default_prompt: "Use $invoicing to prepare a consulting invoice from activities data."

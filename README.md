@@ -18,6 +18,7 @@ Or cherry-pick individual skills by copying their directories into `~/.claude/sk
 |-------|-------------|--------------|
 | [apple-calendar-mcp](apple-calendar-mcp/) | Apple Calendar & Reminders via EventKit MCP server — includes CLI workaround for Claude Code schema truncation | [mcp-server-apple-events](https://github.com/fradser/mcp-server-apple-events) v1.3.0+ |
 | [apple-docs](apple-docs/) | Apple developer documentation lookup via Context7 | [Context7 MCP server](https://github.com/upstash/context7) |
+| [invoicing](invoicing/) | Consulting invoices from structured activity data with registry and HIL checks | OB/Aya activities + invoicing repo |
 | [storekit-testing](storekit-testing/) | StoreKit 2 testing — unit tests, sandbox/TestFlight checklists, App Store Connect validation | None |
 
 ## Dependencies
