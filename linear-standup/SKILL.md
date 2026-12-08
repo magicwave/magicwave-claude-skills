@@ -56,7 +56,7 @@ Ask **1-2 focused questions** based on what the report surfaces. These should be
 Good questions:
 - "ERIC-38 has been in-progress 5 days with no sub-tasks — still active or should we break it down?"
 - "Project X has 3 things due this week but nothing started — want to pull one into today's focus?"
-- "You completed 4 tasks in AiA yesterday but the NAS backup project hasn't moved — intentional?"
+- "You completed 4 tasks in aya-activities yesterday but the NAS backup project hasn't moved — intentional?"
 
 Bad questions (avoid):
 - "ERIC-38 has been in-progress for more than 3 days" (just flagging a number)

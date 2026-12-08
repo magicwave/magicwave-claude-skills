@@ -12,7 +12,7 @@ Save durable, system-level knowledge to Aya Strategic Memory (`aya-kb/memory/`).
 | Yes — Strategic Memory | No — Goes Elsewhere |
 |------------------------|---------------------|
 | Architecture decisions and rationale | Feature ideas → `aya-docs/ideas/` |
-| Workflow conventions | Activity observations → AiA captures |
+| Workflow conventions | Activity observations → aya-activities captures |
 | Cross-component learnings | Implementation status → session extracts / auto-memory |
 | User preferences affecting system design | Priority orderings → Claude auto-memory (changes frequently) |
 | Communication patterns | Temporary project state → Claude auto-memory |

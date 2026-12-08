@@ -1,9 +1,9 @@
 ---
-name: aia-captures
+name: aya-captures
 description: Use when asked to copy, export, get, download activity log captures from iCloud, or when asked to upload, import, restore, push an edited captures file back to the phone app via iCloud
 ---
 
-# AiA Captures File Transfer
+# Aya Captures File Transfer (formerly aia-captures)
 
 Export or import the live `captures.txt` file, or inspect the encrypted archive artifact that backs
 up both capture sources.
@@ -18,7 +18,7 @@ aia-export ~/Downloads        # → ~/Downloads/captures_YY-MM-DD.txt
 ```
 
 - Output is date-stamped; same-day duplicates get numeric suffix
-- Source: `~/Library/Mobile Documents/iCloud~com~magicwavesoftware~AiACapture/Documents/captures.txt`
+- Source: `~/Library/Mobile Documents/iCloud~com~magicwavesoftware~AyaCapture/Documents/captures.txt`
 
 ## Import (local to iCloud)
 
